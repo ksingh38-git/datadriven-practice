@@ -2,7 +2,7 @@
 
 *Buy low, sell high. Identify the ideal moment.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_trade_signal)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_trade_signal)
 
 ## How it went
 
