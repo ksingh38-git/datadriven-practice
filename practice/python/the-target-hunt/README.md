@@ -2,7 +2,7 @@
 
 *Pairs that hit a target. Every one of them.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_target_hunt)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_target_hunt)
 
 ## How it went
 
