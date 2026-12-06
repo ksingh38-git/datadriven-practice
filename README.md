@@ -73,7 +73,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Only Here](./practice/sql/only-here) | SQL | Hard | 2026-10-02 |
 | [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Easy | 2026-10-02 |
 | [Character Position in Endpoint](./practice/sql/character-position-in-endpoint) | SQL | Easy | 2026-10-02 |
-| [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Easy | 2026-09-23 |
+| [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-09-23 |
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-09-22 |
 | [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-09-22 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-09-22 |
