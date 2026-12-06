@@ -49,7 +49,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Filtered User Roster](./practice/sql/filtered-user-roster) | SQL | Easy | 2026-10-04 |
 | [The Crowded Hour](./practice/sql/the-crowded-hour) | SQL | Easy | 2026-10-03 |
 | [Product Name Letter Replace](./practice/sql/product-name-letter-replace) | SQL | Easy | 2026-10-03 |
-| [Low-Volume Stream Topics](./practice/sql/low-volume-stream-topics) | SQL | Medium | 2026-10-03 |
+| [Low-Volume Stream Topics](./practice/sql/low-volume-stream-topics) | SQL | Easy | 2026-10-03 |
 | [Repeat Purchase Window](./practice/sql/repeat-purchase-window) | SQL | Medium | 2026-10-03 |
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-10-03 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-10-03 |
