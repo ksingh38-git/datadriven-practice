@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [The Loudest Caller](./practice/sql/the-loudest-caller) | SQL | Easy | 2026-10-05 |
 | [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Easy | 2026-10-05 |
 | [Repeat Buyers Across Halves](./practice/sql/repeat-buyers-across-halves) | SQL | Medium | 2026-10-05 |
-| [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Medium | 2026-10-05 |
+| [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Easy | 2026-10-05 |
 | [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-10-05 |
 | [Transaction Share of User Spend](./practice/sql/transaction-share-of-user-spend) | SQL | Medium | 2026-10-05 |
 | [Titles Ending With S](./practice/sql/titles-ending-with-s) | SQL | Easy | 2026-10-05 |
