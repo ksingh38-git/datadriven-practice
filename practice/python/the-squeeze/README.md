@@ -2,7 +2,7 @@
 
 *aaabbb gets old fast. Shrink it.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_squeeze)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_squeeze)
 
 ## How it went
 
