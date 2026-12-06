@@ -109,7 +109,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Suspected Bot Sessions](./practice/spark/suspected-bot-sessions) | Spark | Easy | 2026-08-13 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-08-13 |
 | [The Deep Dictionary](./practice/python/the-deep-dictionary) | Python | Easy | 2026-08-13 |
-| [The First Stranger](./practice/python/the-first-stranger) | Python | Easy | 2026-07-22 |
+| [The First Stranger](./practice/python/the-first-stranger) | Python | Medium | 2026-07-22 |
 | [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-07-22 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-07-21 |
 | [The Ones That Come Back](./practice/python/the-ones-that-come-back) | Python | Easy | 2026-07-21 |
