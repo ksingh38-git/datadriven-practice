@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Health Checks per Service](./practice/sql/health-checks-per-service) | SQL | Easy | 2026-10-05 |
 | [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Easy | 2026-10-05 |
 | [Even-ID February Signups](./practice/sql/even-id-february-signups) | SQL | Easy | 2026-10-05 |
-| [The Perennials](./practice/sql/the-perennials) | SQL | Easy | 2026-10-05 |
+| [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-10-05 |
 | [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-10-05 |
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-10-05 |
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-10-05 |
