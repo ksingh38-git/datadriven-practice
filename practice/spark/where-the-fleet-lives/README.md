@@ -2,7 +2,7 @@
 
 *Six regions on the map. Where does the fleet cluster?*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/where_the_fleet_lives)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/where_the_fleet_lives)
 
 ## How it went
 
