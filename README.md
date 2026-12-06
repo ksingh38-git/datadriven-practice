@@ -77,7 +77,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Every Trace](./practice/python/every-trace) | Python | Medium | 2026-09-22 |
 | [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-09-22 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-09-22 |
-| [Null Counter](./practice/python/null-counter) | Python | Easy | 2026-09-22 |
+| [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-09-22 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-09-22 |
 | [Explode List](./practice/python/explode-list) | Python | Easy | 2026-09-22 |
 | [Batch Records](./practice/python/batch-records) | Python | Easy | 2026-09-20 |
