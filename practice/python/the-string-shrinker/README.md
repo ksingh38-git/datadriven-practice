@@ -2,7 +2,7 @@
 
 *Compress the string. Shorter wins.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_string_shrinker)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_string_shrinker)
 
 ## How it went
 
