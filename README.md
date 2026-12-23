@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 |---|---|---|---|
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-11-13 |
 | [The Notification That Paid Off](./practice/sql/the-notification-that-paid-off) | SQL | Easy | 2026-10-06 |
-| [The Tiebreaker](./practice/sql/the-tiebreaker) | SQL | Easy | 2026-10-05 |
+| [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-10-05 |
 | [Largest Single Cloud Cost](./practice/sql/largest-single-cloud-cost) | SQL | Medium | 2026-10-05 |
 | [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-10-05 |
 | [Top 10 CPU-Heavy Nodes](./practice/sql/top-10-cpu-heavy-nodes) | SQL | Easy | 2026-10-05 |
