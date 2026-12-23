@@ -1,8 +1,8 @@
-# The Output Peak
+# The Golden Stretch
 
-*One stretch outpaced all the others.*
+*We left the bad numbers in*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_output_peak)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_golden_stretch)
 
 ## How it went
 

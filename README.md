@@ -42,7 +42,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-10-05 |
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-10-05 |
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-10-05 |
-| [The Output Peak](./practice/python/the-output-peak) | Python | Hard | 2026-10-04 |
+| [The Golden Stretch](./practice/python/the-golden-stretch) | Python | Hard | 2026-10-04 |
 | [The Trade Signal](./practice/python/the-trade-signal) | Python | Medium | 2026-10-04 |
 | [The String Shrinker](./practice/python/the-string-shrinker) | Python | Hard | 2026-10-04 |
 | [The Target Hunt](./practice/python/the-target-hunt) | Python | Hard | 2026-10-04 |
