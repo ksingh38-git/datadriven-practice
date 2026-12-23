@@ -71,7 +71,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-10-02 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-10-02 |
 | [Only Here](./practice/sql/only-here) | SQL | Hard | 2026-10-02 |
-| [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Medium | 2026-10-02 |
+| [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-10-02 |
 | [Special Delivery](./practice/sql/special-delivery) | SQL | Medium | 2026-10-02 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-09-23 |
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-09-22 |
