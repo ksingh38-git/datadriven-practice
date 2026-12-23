@@ -66,7 +66,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Device Type Serving Most Users](./practice/sql/device-type-serving-most-users) | SQL | Medium | 2026-10-02 |
 | [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Medium | 2026-10-02 |
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-10-02 |
-| [Inactive Users in Date Range](./practice/sql/inactive-users-in-date-range) | SQL | Medium | 2026-10-02 |
+| [Gone for the Summer](./practice/sql/gone-for-the-summer) | SQL | Medium | 2026-10-02 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-10-02 |
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-10-02 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-10-02 |
