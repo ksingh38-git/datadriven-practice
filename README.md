@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-10-05 |
 | [Steady Money](./practice/sql/steady-money) | SQL | Medium | 2026-10-05 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-10-05 |
-| [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Medium | 2026-10-05 |
+| [Always in June](./practice/sql/always-in-june) | SQL | Medium | 2026-10-05 |
 | [Even-ID February Signups](./practice/sql/even-id-february-signups) | SQL | Easy | 2026-10-05 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-10-05 |
 | [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-10-05 |
