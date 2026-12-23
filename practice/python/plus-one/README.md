@@ -1,8 +1,8 @@
-# The Target Hunt
+# Plus One
 
-*Pairs that hit a target. Every one of them.*
+*No payment gets a second date*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_target_hunt)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/plus_one)
 
 ## How it went
 
