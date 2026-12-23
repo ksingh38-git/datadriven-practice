@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Medium | 2026-10-05 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-10-05 |
 | [Top Services by Uptime](./practice/sql/top-services-by-uptime) | SQL | Medium | 2026-10-05 |
-| [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-05 |
+| [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-10-05 |
 | [Steady Money](./practice/sql/steady-money) | SQL | Medium | 2026-10-05 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-10-05 |
 | [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Medium | 2026-10-05 |
