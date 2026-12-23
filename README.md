@@ -93,7 +93,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-09-16 |
 | [The Squeeze](./practice/python/the-squeeze) | Python | Hard | 2026-09-15 |
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-09-15 |
-| [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-09-15 |
+| [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-09-15 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-09-09 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-09-08 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-09-08 |
