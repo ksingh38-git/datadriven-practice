@@ -85,7 +85,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-09-19 |
 | [Dead Ringers](./practice/python/dead-ringers) | Python | Easy | 2026-09-19 |
 | [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-09-17 |
-| [In the Shadow of the Peak](./practice/sql/in-the-shadow-of-the-peak) | SQL | Hard | 2026-09-17 |
+| [Cloud Cover](./practice/sql/cloud-cover) | SQL | Hard | 2026-09-17 |
 | [Hard to Put Down](./practice/sql/hard-to-put-down) | SQL | Easy | 2026-09-16 |
 | [Downhill From Here](./practice/python/downhill-from-here) | Python | Easy | 2026-09-16 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-09-16 |
