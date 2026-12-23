@@ -87,7 +87,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-09-17 |
 | [In the Shadow of the Peak](./practice/sql/in-the-shadow-of-the-peak) | SQL | Hard | 2026-09-17 |
 | [Average Session Duration by Device](./practice/sql/average-session-duration-by-device) | SQL | Easy | 2026-09-16 |
-| [Sort Descending](./practice/python/sort-descending) | Python | Easy | 2026-09-16 |
+| [Downhill From Here](./practice/python/downhill-from-here) | Python | Easy | 2026-09-16 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-09-16 |
 | [Subarray Signal](./practice/python/subarray-signal) | Python | Medium | 2026-09-16 |
 | [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-09-16 |
