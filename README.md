@@ -67,7 +67,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Medium | 2026-10-02 |
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-10-02 |
 | [Inactive Users in Date Range](./practice/sql/inactive-users-in-date-range) | SQL | Medium | 2026-10-02 |
-| [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-10-02 |
+| [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-10-02 |
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-10-02 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-10-02 |
 | [Only Here](./practice/sql/only-here) | SQL | Hard | 2026-10-02 |
