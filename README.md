@@ -60,7 +60,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Third Highest Spender](./practice/sql/third-highest-spender) | SQL | Medium | 2026-10-03 |
 | [The February Cohort](./practice/sql/the-february-cohort) | SQL | Easy | 2026-10-03 |
 | [CDN-Related DNS Lookups](./practice/sql/cdn-related-dns-lookups) | SQL | Easy | 2026-10-03 |
-| [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-10-03 |
+| [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-10-03 |
 | [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-10-03 |
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-10-03 |
 | [Device Type Serving Most Users](./practice/sql/device-type-serving-most-users) | SQL | Medium | 2026-10-02 |
