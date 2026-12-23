@@ -84,7 +84,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-09-19 |
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-09-19 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-09-19 |
-| [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-09-17 |
+| [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-09-17 |
 | [In the Shadow of the Peak](./practice/sql/in-the-shadow-of-the-peak) | SQL | Hard | 2026-09-17 |
 | [Hard to Put Down](./practice/sql/hard-to-put-down) | SQL | Easy | 2026-09-16 |
 | [Downhill From Here](./practice/python/downhill-from-here) | Python | Easy | 2026-09-16 |
