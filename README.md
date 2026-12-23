@@ -75,7 +75,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Character Position in Endpoint](./practice/sql/character-position-in-endpoint) | SQL | Medium | 2026-10-02 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-09-23 |
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-09-22 |
-| [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-09-22 |
+| [Starting From Nothing](./practice/python/starting-from-nothing) | Python | Easy | 2026-09-22 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-09-22 |
 | [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-09-22 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-09-22 |
