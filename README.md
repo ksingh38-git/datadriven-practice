@@ -82,7 +82,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Explode List](./practice/python/explode-list) | Python | Easy | 2026-09-22 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-09-20 |
 | [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-09-19 |
-| [Column Range](./practice/python/column-range) | Python | Easy | 2026-09-19 |
+| [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-09-19 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-09-19 |
 | [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-09-17 |
 | [In the Shadow of the Peak](./practice/sql/in-the-shadow-of-the-peak) | SQL | Hard | 2026-09-17 |
