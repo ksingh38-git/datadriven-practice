@@ -95,7 +95,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-09-15 |
 | [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-09-15 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-09-09 |
-| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-09-08 |
+| [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-09-08 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-09-08 |
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-09-07 |
 | [The Odd Digits](./practice/python/the-odd-digits) | Python | Easy | 2026-09-07 |
