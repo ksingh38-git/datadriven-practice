@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Hard | 2026-10-05 |
 | [Users Without Sessions](./practice/sql/users-without-sessions) | SQL | Medium | 2026-10-05 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-10-05 |
-| [Trim Search Terms Left](./practice/sql/trim-search-terms-left) | SQL | Easy | 2026-10-05 |
+| [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-10-05 |
 | [The Loudest Caller](./practice/sql/the-loudest-caller) | SQL | Medium | 2026-10-05 |
 | [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Medium | 2026-10-05 |
 | [Repeat Buyers Across Halves](./practice/sql/repeat-buyers-across-halves) | SQL | Medium | 2026-10-05 |
