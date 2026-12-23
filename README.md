@@ -77,7 +77,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-09-22 |
 | [Starting From Nothing](./practice/python/starting-from-nothing) | Python | Easy | 2026-09-22 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-09-22 |
-| [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-09-22 |
+| [Nothing to Declare](./practice/python/nothing-to-declare) | Python | Medium | 2026-09-22 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-09-22 |
 | [Back From the Lab](./practice/python/back-from-the-lab) | Python | Easy | 2026-09-22 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-09-20 |
