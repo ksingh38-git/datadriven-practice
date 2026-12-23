@@ -68,7 +68,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-10-02 |
 | [Gone for the Summer](./practice/sql/gone-for-the-summer) | SQL | Medium | 2026-10-02 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-10-02 |
-| [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-10-02 |
+| [Never the Same Again](./practice/sql/never-the-same-again) | SQL | Medium | 2026-10-02 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-10-02 |
 | [Only Here](./practice/sql/only-here) | SQL | Hard | 2026-10-02 |
 | [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-10-02 |
