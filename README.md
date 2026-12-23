@@ -81,7 +81,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-09-22 |
 | [Back From the Lab](./practice/python/back-from-the-lab) | Python | Easy | 2026-09-22 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-09-20 |
-| [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-09-19 |
+| [All by Themselves](./practice/python/all-by-themselves) | Python | Easy | 2026-09-19 |
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-09-19 |
 | [Dead Ringers](./practice/python/dead-ringers) | Python | Easy | 2026-09-19 |
 | [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-09-17 |
