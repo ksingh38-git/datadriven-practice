@@ -65,7 +65,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-10-03 |
 | [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-10-02 |
 | [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Medium | 2026-10-02 |
-| [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-10-02 |
+| [The Last Migration](./practice/sql/the-last-migration) | SQL | Easy | 2026-10-02 |
 | [Gone for the Summer](./practice/sql/gone-for-the-summer) | SQL | Medium | 2026-10-02 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-10-02 |
 | [Never the Same Again](./practice/sql/never-the-same-again) | SQL | Medium | 2026-10-02 |
