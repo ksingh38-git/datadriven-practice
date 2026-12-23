@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Top 10 CPU-Heavy Nodes](./practice/sql/top-10-cpu-heavy-nodes) | SQL | Easy | 2026-10-05 |
 | [US-East KV Store Entries](./practice/sql/us-east-kv-store-entries) | SQL | Easy | 2026-10-05 |
 | [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Hard | 2026-10-05 |
-| [Users Without Sessions](./practice/sql/users-without-sessions) | SQL | Medium | 2026-10-05 |
+| [Cold Feet](./practice/sql/cold-feet) | SQL | Medium | 2026-10-05 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-10-05 |
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-10-05 |
 | [The Loudest Caller](./practice/sql/the-loudest-caller) | SQL | Medium | 2026-10-05 |
