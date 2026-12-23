@@ -57,7 +57,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Something to Say](./practice/sql/something-to-say) | SQL | Easy | 2026-10-03 |
 | [In So Many Words](./practice/sql/in-so-many-words) | SQL | Easy | 2026-10-03 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-10-03 |
-| [Third Highest Spender](./practice/sql/third-highest-spender) | SQL | Medium | 2026-10-03 |
+| [Going for Bronze](./practice/sql/going-for-bronze) | SQL | Medium | 2026-10-03 |
 | [Class of February](./practice/sql/class-of-february) | SQL | Easy | 2026-10-03 |
 | [CDN-Related DNS Lookups](./practice/sql/cdn-related-dns-lookups) | SQL | Easy | 2026-10-03 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-10-03 |
