@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Busy Enough](./practice/sql/busy-enough) | SQL | Easy | 2026-10-05 |
 | [Under Heavy Load](./practice/sql/under-heavy-load) | SQL | Easy | 2026-10-05 |
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-10-05 |
-| [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Hard | 2026-10-05 |
+| [No Two Weeks Alike](./practice/sql/no-two-weeks-alike) | SQL | Hard | 2026-10-05 |
 | [Cold Feet](./practice/sql/cold-feet) | SQL | Medium | 2026-10-05 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-10-05 |
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-10-05 |
