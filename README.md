@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-11-13 |
 | [The Notification That Paid Off](./practice/sql/the-notification-that-paid-off) | SQL | Easy | 2026-10-06 |
 | [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-10-05 |
-| [Largest Single Cloud Cost](./practice/sql/largest-single-cloud-cost) | SQL | Medium | 2026-10-05 |
+| [Biggest Cloud in the Sky](./practice/sql/biggest-cloud-in-the-sky) | SQL | Medium | 2026-10-05 |
 | [Busy Enough](./practice/sql/busy-enough) | SQL | Easy | 2026-10-05 |
 | [Under Heavy Load](./practice/sql/under-heavy-load) | SQL | Easy | 2026-10-05 |
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-10-05 |
