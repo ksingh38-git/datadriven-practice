@@ -37,7 +37,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Steady Money](./practice/sql/steady-money) | SQL | Medium | 2026-10-05 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-10-05 |
 | [Always in June](./practice/sql/always-in-june) | SQL | Medium | 2026-10-05 |
-| [Even-ID February Signups](./practice/sql/even-id-february-signups) | SQL | Easy | 2026-10-05 |
+| [The February Offer](./practice/sql/the-february-offer) | SQL | Easy | 2026-10-05 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-10-05 |
 | [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-10-05 |
 | [Sky High](./practice/sql/sky-high) | SQL | Medium | 2026-10-05 |
