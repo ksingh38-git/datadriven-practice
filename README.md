@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Worth Its Weight](./practice/sql/worth-its-weight) | SQL | Medium | 2026-10-05 |
 | [Cover to Cover](./practice/sql/cover-to-cover) | SQL | Easy | 2026-10-05 |
 | [Caller Unknown](./practice/sql/caller-unknown) | SQL | Medium | 2026-10-05 |
-| [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-10-05 |
+| [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-10-05 |
 | [Keys That Never Die](./practice/sql/keys-that-never-die) | SQL | Easy | 2026-10-05 |
 | [The Daily Crown](./practice/sql/the-daily-crown) | SQL | Hard | 2026-10-05 |
 | [Caught in the Middle](./practice/sql/caught-in-the-middle) | SQL | Medium | 2026-10-05 |
