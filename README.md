@@ -89,7 +89,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Hard to Put Down](./practice/sql/hard-to-put-down) | SQL | Easy | 2026-09-16 |
 | [Downhill From Here](./practice/python/downhill-from-here) | Python | Easy | 2026-09-16 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-09-16 |
-| [Subarray Signal](./practice/python/subarray-signal) | Python | Medium | 2026-09-16 |
+| [Rising Signal](./practice/python/rising-signal) | Python | Medium | 2026-09-16 |
 | [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-09-16 |
 | [The Squeeze](./practice/python/the-squeeze) | Python | Hard | 2026-09-15 |
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-09-15 |
