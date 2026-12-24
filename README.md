@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-10-05 |
 | [Keys That Never Die](./practice/sql/keys-that-never-die) | SQL | Easy | 2026-10-05 |
 | [The Daily Crown](./practice/sql/the-daily-crown) | SQL | Hard | 2026-10-05 |
-| [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Medium | 2026-10-05 |
+| [Caught in the Middle](./practice/sql/caught-in-the-middle) | SQL | Medium | 2026-10-05 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-10-05 |
 | [The Last to Go Down](./practice/sql/the-last-to-go-down) | SQL | Medium | 2026-10-05 |
 | [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-10-05 |
