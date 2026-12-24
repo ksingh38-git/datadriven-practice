@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-10-05 |
 | [The Loudest Caller](./practice/sql/the-loudest-caller) | SQL | Medium | 2026-10-05 |
 | [One Sitting](./practice/sql/one-sitting) | SQL | Medium | 2026-10-05 |
-| [Repeat Buyers Across Halves](./practice/sql/repeat-buyers-across-halves) | SQL | Medium | 2026-10-05 |
+| [Still a Regular](./practice/sql/still-a-regular) | SQL | Medium | 2026-10-05 |
 | [The Price of Fame](./practice/sql/the-price-of-fame) | SQL | Easy | 2026-10-05 |
 | [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-10-05 |
 | [Worth Its Weight](./practice/sql/worth-its-weight) | SQL | Medium | 2026-10-05 |
