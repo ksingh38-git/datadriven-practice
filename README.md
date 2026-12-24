@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [The Notification That Paid Off](./practice/sql/the-notification-that-paid-off) | SQL | Easy | 2026-10-06 |
 | [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-10-05 |
 | [Largest Single Cloud Cost](./practice/sql/largest-single-cloud-cost) | SQL | Medium | 2026-10-05 |
-| [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-10-05 |
+| [Busy Enough](./practice/sql/busy-enough) | SQL | Easy | 2026-10-05 |
 | [Under Heavy Load](./practice/sql/under-heavy-load) | SQL | Easy | 2026-10-05 |
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-10-05 |
 | [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Hard | 2026-10-05 |
