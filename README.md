@@ -40,7 +40,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Even-ID February Signups](./practice/sql/even-id-february-signups) | SQL | Easy | 2026-10-05 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-10-05 |
 | [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-10-05 |
-| [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-10-05 |
+| [Sky High](./practice/sql/sky-high) | SQL | Medium | 2026-10-05 |
 | [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-10-05 |
 | [The Golden Stretch](./practice/python/the-golden-stretch) | Python | Hard | 2026-10-04 |
 | [The Trade Signal](./practice/python/the-trade-signal) | Python | Medium | 2026-10-04 |
