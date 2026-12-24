@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [One Sitting](./practice/sql/one-sitting) | SQL | Medium | 2026-10-05 |
 | [Repeat Buyers Across Halves](./practice/sql/repeat-buyers-across-halves) | SQL | Medium | 2026-10-05 |
 | [The Price of Fame](./practice/sql/the-price-of-fame) | SQL | Easy | 2026-10-05 |
-| [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-10-05 |
+| [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-10-05 |
 | [Worth Its Weight](./practice/sql/worth-its-weight) | SQL | Medium | 2026-10-05 |
 | [Cover to Cover](./practice/sql/cover-to-cover) | SQL | Easy | 2026-10-05 |
 | [Caller Unknown](./practice/sql/caller-unknown) | SQL | Medium | 2026-10-05 |
