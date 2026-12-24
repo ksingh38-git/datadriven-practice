@@ -98,7 +98,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-09-08 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-09-08 |
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-09-07 |
-| [The Odd Digits](./practice/python/the-odd-digits) | Python | Easy | 2026-09-07 |
+| [Strange Cargo](./practice/python/strange-cargo) | Python | Easy | 2026-09-07 |
 | [The All Clear](./practice/sql/the-all-clear) | SQL | Medium | 2026-09-07 |
 | [Open Wounds](./practice/spark/open-wounds) | Spark | Hard | 2026-08-14 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-08-14 |
