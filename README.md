@@ -49,7 +49,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [New Terms Apply](./practice/sql/new-terms-apply) | SQL | Hard | 2026-10-04 |
 | [The Crowded Hour](./practice/sql/the-crowded-hour) | SQL | Hard | 2026-10-03 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-10-03 |
-| [Low-Volume Stream Topics](./practice/sql/low-volume-stream-topics) | SQL | Easy | 2026-10-03 |
+| [Dead Air](./practice/sql/dead-air) | SQL | Easy | 2026-10-03 |
 | [When Regulars Go Quiet](./practice/sql/when-regulars-go-quiet) | SQL | Medium | 2026-10-03 |
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-10-03 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-10-03 |
