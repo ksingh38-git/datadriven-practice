@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Largest Single Cloud Cost](./practice/sql/largest-single-cloud-cost) | SQL | Medium | 2026-10-05 |
 | [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-10-05 |
 | [Under Heavy Load](./practice/sql/under-heavy-load) | SQL | Easy | 2026-10-05 |
-| [US-East KV Store Entries](./practice/sql/us-east-kv-store-entries) | SQL | Easy | 2026-10-05 |
+| [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-10-05 |
 | [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Hard | 2026-10-05 |
 | [Cold Feet](./practice/sql/cold-feet) | SQL | Medium | 2026-10-05 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-10-05 |
