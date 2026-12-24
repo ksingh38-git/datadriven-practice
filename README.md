@@ -108,7 +108,7 @@ Scored work from [DataDriven](https://datadriven.io/u/formal_wolf_7586), committ
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-08-13 |
 | [Gone in Seconds](./practice/spark/gone-in-seconds) | Spark | Medium | 2026-08-13 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-08-13 |
-| [The Deep Dictionary](./practice/python/the-deep-dictionary) | Python | Hard | 2026-08-13 |
+| [Dinner and an Opinion](./practice/python/dinner-and-an-opinion) | Python | Hard | 2026-08-13 |
 | [The First Stranger](./practice/python/the-first-stranger) | Python | Medium | 2026-07-22 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-07-22 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-07-21 |
