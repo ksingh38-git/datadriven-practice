@@ -1,6 +1,6 @@
 # The Trade Signal
 
-*Buy low, sell high. Identify the ideal moment.*
+*Two days made the whole fortune*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_trade_signal)
 
