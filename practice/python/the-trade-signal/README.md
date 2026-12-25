@@ -1,6 +1,6 @@
 # The Trade Signal
 
-*Two days made the whole fortune*
+*2 days made the whole fortune*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_trade_signal)
 
