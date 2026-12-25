@@ -1,6 +1,6 @@
 # The Squeeze
 
-*aaabbb gets old fast. Shrink it.*
+*Shrinking a machine's diary can backfire*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_squeeze)
 
